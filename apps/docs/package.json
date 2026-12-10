@@ -13,9 +13,9 @@
     "typescript": "^5.9.3"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.42.6",
-    "astro": "^7.3.8",
-    "sharp": "^0.35.5",
+    "@astrojs/starlight": "^0.43.2",
+    "astro": "^7.4.14",
+    "sharp": "^0.35.6",
     "starlight-llms-txt": "^0.12.0"
   }
 }
